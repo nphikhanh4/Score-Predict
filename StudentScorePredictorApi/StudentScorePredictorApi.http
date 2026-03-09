@@ -1,0 +1,16 @@
+@StudentScorePredictorApi_HostAddress = http://localhost:5228
+
+GET {{StudentScorePredictorApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+POST {{StudentScorePredictorApi_HostAddress}}/predict/semester
+Content-Type: application/json
+
+{
+  "currentSemester": 8,
+  "gpaHistory": [8.5, 8.2, 8.0, 7.8, 7.5, 7.2, 6.8]
+}
+
+###
